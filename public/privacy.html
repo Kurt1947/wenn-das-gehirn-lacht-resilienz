@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Datenschutz | Resilienz fuer Anfaenger</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f3ec;
+        --card: #fffdf9;
+        --text: #2d241d;
+        --muted: #66584c;
+        --accent: #b86835;
+        --border: #e6d8c9;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background:
+          radial-gradient(circle at top, #fff8ef 0%, var(--bg) 45%, #efe5d8 100%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+
+      .card {
+        background: color-mix(in srgb, var(--card) 92%, white);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 32px 24px;
+        box-shadow: 0 20px 60px rgba(82, 56, 34, 0.08);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.2;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(2rem, 4vw, 3rem);
+      }
+
+      h2 {
+        margin-top: 28px;
+        font-size: 1.2rem;
+      }
+
+      p,
+      li {
+        font-size: 1rem;
+      }
+
+      .eyebrow {
+        color: var(--accent);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: 0.8rem;
+        margin-bottom: 8px;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="card">
+        <div class="eyebrow">Resilienz fuer Anfaenger</div>
+        <h1>Datenschutzerklaerung</h1>
+        <p class="muted">Letzte Aktualisierung: 26.03.2026</p>
+
+        <p>
+          Die App <strong>Resilienz fuer Anfaenger</strong> verarbeitet Inhalte, die du in der
+          App erzeugst, damit die App ihre Funktionen bereitstellen kann.
+        </p>
+
+        <h2>Welche Daten verarbeitet werden</h2>
+        <ul>
+          <li>Texteingaben und Sitzungsergebnisse</li>
+          <li>generierte Bilder</li>
+          <li>eine lokal erzeugte, persistente Geraete-ID</li>
+        </ul>
+
+        <h2>Wofuer die Daten genutzt werden</h2>
+        <ul>
+          <li>Bereitstellung der App-Funktionalitaet</li>
+          <li>Speicherung persoenlicher Verlaeufe und Galerie-Inhalte</li>
+          <li>Personalisierung innerhalb der App</li>
+        </ul>
+
+        <h2>Dienste</h2>
+        <p>Fuer Datenspeicherung und serverseitige Funktionen wird Supabase genutzt.</p>
+
+        <h2>Tracking und Werbung</h2>
+        <p>Im iOS-Projekt ist derzeit keine aktive Third-Party-Tracking- oder Werbe-SDK-Integration vorgesehen.</p>
+
+        <h2>Kontakt</h2>
+        <p>
+          Fragen zum Datenschutz koennen an
+          <a href="mailto:kurt-bauer@gmx.at">kurt-bauer@gmx.at</a>
+          gesendet werden.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

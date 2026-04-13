@@ -1,0 +1,34 @@
+<svg width="520" height="720" viewBox="0 0 520 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="720" rx="36" fill="#0E161C"/>
+  <rect width="520" height="720" rx="36" fill="url(#bg2)"/>
+  <rect x="34" y="34" width="452" height="652" rx="30" fill="url(#photo2)" stroke="#EDF1F4" stroke-opacity="0.12"/>
+  <rect x="56" y="56" width="180" height="34" rx="17" fill="#10181F" fill-opacity="0.58" stroke="#CFE1DB" stroke-opacity="0.36"/>
+  <text x="80" y="78" fill="#CFE1DB" fill-opacity="0.92" font-family="Arial, sans-serif" font-size="16" letter-spacing="2.6">REPORTAGE</text>
+  <path d="M34 450C78 407 116 382 163 374C228 363 282 401 340 397C392 393 442 353 486 322V686H34V450Z" fill="#283640" fill-opacity="0.78"/>
+  <path d="M65 384H438V512C438 555.078 403.078 590 360 590H143C99.9218 590 65 555.078 65 512V384Z" fill="#22303A" fill-opacity="0.88" stroke="#EDF1F4" stroke-opacity="0.1"/>
+  <rect x="92" y="414" width="318" height="120" rx="26" fill="#405661"/>
+  <path d="M112 509C164 465 205 431 242 396C267 372 296 342 336 320C363 305 391 299 419 301V534H112V509Z" fill="#8B6A54" fill-opacity="0.48"/>
+  <path d="M118 510H178L194 476H136L118 510Z" fill="#1A242C"/>
+  <path d="M196 510H260L276 476H214L196 510Z" fill="#1A242C"/>
+  <path d="M278 510H344L360 476H296L278 510Z" fill="#1A242C"/>
+  <path d="M360 510H400V476H374L360 510Z" fill="#1A242C"/>
+  <circle cx="164" cy="528" r="19" fill="#11191F"/>
+  <circle cx="352" cy="528" r="19" fill="#11191F"/>
+  <path d="M113 562H402V590C402 610.987 384.987 628 364 628H151C130.013 628 113 610.987 113 590V562Z" fill="#0F171E" fill-opacity="0.72"/>
+  <text x="132" y="597" fill="#FFF7E7" fill-opacity="0.96" font-family="Arial, sans-serif" font-size="25" font-weight="700">Hilfskonvoi im Nachrichtenbild</text>
+  <text x="132" y="622" fill="#D5DEE3" fill-opacity="0.84" font-family="Arial, sans-serif" font-size="18">rauchig, gedimmt, dokumentarisch</text>
+  <path d="M0 540C68 508 143 496 213 515C297 538 349 590 430 602C460 607 488 607 520 603V720H0V540Z" fill="#243441"/>
+  <path d="M79 548C110 517 146 502 182 503C219 504 244 527 264 554C283 580 304 603 342 604C376 605 401 589 434 558" stroke="#F4DFA8" stroke-opacity="0.68" stroke-width="7" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg2" x1="72" y1="33" x2="430" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A515F"/>
+      <stop offset="0.55" stop-color="#182732"/>
+      <stop offset="1" stop-color="#0B1218"/>
+    </linearGradient>
+    <linearGradient id="photo2" x1="90" y1="49" x2="394" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#526872"/>
+      <stop offset="0.44" stop-color="#273844"/>
+      <stop offset="1" stop-color="#10181F"/>
+    </linearGradient>
+  </defs>
+</svg>

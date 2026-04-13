@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 42 28% 97%;
+    --foreground: 155 15% 18%;
+
+    --card: 42 25% 96%;
+    --card-foreground: 155 15% 18%;
+
+    --popover: 42 25% 96%;
+    --popover-foreground: 155 15% 18%;
+
+    --primary: 155 30% 38%;
+    --primary-foreground: 42 28% 97%;
+
+    --secondary: 42 22% 91%;
+    --secondary-foreground: 155 15% 25%;
+
+    --muted: 42 18% 92%;
+    --muted-foreground: 155 8% 48%;
+
+    --accent: 42 55% 78%;
+    --accent-foreground: 155 15% 18%;
+
+    --destructive: 0 55% 48%;
+    --destructive-foreground: 42 28% 97%;
+
+    --border: 42 18% 86%;
+    --input: 42 18% 86%;
+    --ring: 155 30% 38%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 42 25% 95%;
+    --sidebar-foreground: 155 15% 25%;
+    --sidebar-primary: 155 30% 38%;
+    --sidebar-primary-foreground: 42 28% 97%;
+    --sidebar-accent: 42 22% 89%;
+    --sidebar-accent-foreground: 155 15% 25%;
+    --sidebar-border: 42 18% 86%;
+    --sidebar-ring: 155 30% 38%;
+
+    --warmth: 32 55% 65%;
+    --calm: 195 25% 72%;
+    --light: 45 75% 82%;
+    --nature: 130 22% 65%;
+    --gold: 42 65% 55%;
+  }
+
+  .dark {
+    --background: 155 25% 10%;
+    --foreground: 42 20% 90%;
+
+    --card: 155 22% 12%;
+    --card-foreground: 42 20% 90%;
+
+    --popover: 155 22% 12%;
+    --popover-foreground: 42 20% 90%;
+
+    --primary: 155 28% 50%;
+    --primary-foreground: 155 25% 10%;
+
+    --secondary: 155 15% 18%;
+    --secondary-foreground: 42 20% 85%;
+
+    --muted: 155 12% 16%;
+    --muted-foreground: 42 12% 58%;
+
+    --accent: 42 35% 28%;
+    --accent-foreground: 42 20% 90%;
+
+    --destructive: 0 48% 42%;
+    --destructive-foreground: 42 20% 90%;
+
+    --border: 155 12% 20%;
+    --input: 155 12% 20%;
+    --ring: 155 28% 50%;
+
+    --sidebar-background: 155 25% 8%;
+    --sidebar-foreground: 42 20% 85%;
+    --sidebar-primary: 155 28% 50%;
+    --sidebar-primary-foreground: 155 25% 10%;
+    --sidebar-accent: 155 12% 14%;
+    --sidebar-accent-foreground: 42 20% 85%;
+    --sidebar-border: 155 12% 18%;
+    --sidebar-ring: 155 28% 50%;
+  }
+}
+
+.header {
+  padding-top: 16px;
+  padding-bottom: 10px;
+}
+
+.header h1 {
+  margin-bottom: 4px;
+}
+
+.header-subtitle {
+  margin-bottom: 8px;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    -webkit-tap-highlight-color: transparent;
+    box-sizing: border-box;
+  }
+
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  html {
+    overflow-x: hidden;
+    overscroll-behavior: none;
+    background-color: hsl(155, 35%, 15%);
+    height: 100%;
+    font-size: 16px;
+  }
+
+  @media (max-width: 600px) and (min-height: 800px) {
+    html {
+      font-size: 18px;
+    }
+  }
+
+  body {
+    @apply text-foreground font-sans;
+    background-color: hsl(155, 35%, 15%);
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: none;
+    -webkit-overflow-scrolling: touch;
+    -webkit-user-select: none;
+    user-select: none;
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    min-height: 100dvh;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* Allow text selection only on content paragraphs */
+  p, .selectable {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+  }
+
+  /* Disable callout on long-press (iOS) */
+  img, a, button {
+    -webkit-touch-callout: none;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--warmth)));
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+.animate-shake { animation: shake 0.4s ease-in-out; }
+
+@keyframes momentFadeIn {
+  0% { opacity: 0; transform: scale(1.02); filter: blur(4px); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@keyframes momentPlaceholderPulse {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.01); }
+}
+
+@keyframes weavingGlow {
+  0%, 100% { transform: scale(1); opacity: 0.6; filter: blur(10px); }
+  50% { transform: scale(1.4); opacity: 1; filter: blur(20px); }
+}
+
+@keyframes weavingTextPulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+@keyframes float0 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(8px, -12px) scale(1.3); }
+}
+@keyframes float1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-10px, 8px) scale(1.15); }
+}
+@keyframes float2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(6px, 10px) scale(1.2); }
+}
+
+/* Slider "plucked string" vibration */
+@keyframes stringVibrate {
+  0%   { transform: scaleY(1); }
+  15%  { transform: scaleY(1.35); }
+  30%  { transform: scaleY(0.8); }
+  45%  { transform: scaleY(1.18); }
+  60%  { transform: scaleY(0.92); }
+  75%  { transform: scaleY(1.06); }
+  100% { transform: scaleY(1); }
+}
+.slider-string-vibrate {
+  animation: stringVibrate 0.45s ease-out;
+  transform-origin: center;
+}
+
+/* Reward: slide in from bottom */
+@keyframes rewardSlideIn {
+  0% { transform: translateY(100%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes rewardSlideOut {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+/* Reward: golden pulse on the brain image */
+@keyframes rewardGoldenPulse {
+  0%, 100% { filter: brightness(1) drop-shadow(0 0 0px transparent); }
+  50% { filter: brightness(1.15) drop-shadow(0 0 18px hsla(42, 80%, 55%, 0.6)); }
+}
+
+/* Reward: text glow */
+@keyframes rewardTextGlow {
+  0%, 100% { text-shadow: 0 0 8px hsla(42, 80%, 60%, 0.4); }
+  50% { text-shadow: 0 0 20px hsla(42, 80%, 60%, 0.9), 0 0 40px hsla(42, 70%, 50%, 0.4); }
+}
+
+/* Mill animations */
+@keyframes millSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes millIconFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(15deg); }
+}
+
+@keyframes millGearPulse {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.15) rotate(20deg); }
+}
+
+@keyframes particleExplode {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  60% { opacity: 0.8; }
+  100% { transform: translate(var(--px), var(--py)) scale(0.2); opacity: 0; }
+}
+
+@keyframes dustFall {
+  0% { transform: translateY(0) scale(1); opacity: 0.7; }
+  100% { transform: translateY(16px) scale(0.5); opacity: 0; }
+}

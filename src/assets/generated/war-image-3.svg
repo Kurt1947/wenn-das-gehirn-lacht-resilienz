@@ -1,0 +1,35 @@
+<svg width="520" height="720" viewBox="0 0 520 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="720" rx="36" fill="#101920"/>
+  <rect width="520" height="720" rx="36" fill="url(#bg3)"/>
+  <rect x="34" y="34" width="452" height="652" rx="30" fill="url(#photo3)" stroke="#EDF2F4" stroke-opacity="0.12"/>
+  <rect x="58" y="56" width="224" height="34" rx="17" fill="#10181E" fill-opacity="0.58" stroke="#F0D896" stroke-opacity="0.35"/>
+  <text x="81" y="78" fill="#F0D896" fill-opacity="0.94" font-family="Arial, sans-serif" font-size="16" letter-spacing="2.6">MENSCHEN IM BUNKER</text>
+  <path d="M58 194C98 156 140 138 185 138C235 138 276 164 324 164C363 164 407 145 455 102V414H58V194Z" fill="#324653" fill-opacity="0.65"/>
+  <circle cx="355" cy="155" r="62" fill="#E6B663" fill-opacity="0.18"/>
+  <path d="M88 466C104 412 152 374 208 374C248 374 285 394 312 427C337 389 379 364 429 364V640H88V466Z" fill="#1F2C35" fill-opacity="0.86"/>
+  <path d="M127 501C141 457 173 431 214 431C252 431 281 454 298 493C310 462 341 443 375 443C412 443 438 468 450 505" stroke="#F2E5CC" stroke-opacity="0.68" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="173" cy="490" r="18" fill="#10181E"/>
+  <circle cx="354" cy="487" r="18" fill="#10181E"/>
+  <circle cx="246" cy="478" r="24" fill="#F4D27D" fill-opacity="0.82"/>
+  <circle cx="246" cy="478" r="44" fill="url(#halo3)" opacity="0.95"/>
+  <path d="M98 545H424V612C424 639.614 401.614 662 374 662H148C120.386 662 98 639.614 98 612V545Z" fill="#0F171E" fill-opacity="0.72"/>
+  <text x="123" y="580" fill="#FFF6E4" fill-opacity="0.96" font-family="Arial, sans-serif" font-size="25" font-weight="700">Menschen suchen kurz Schutz</text>
+  <text x="123" y="607" fill="#D0DADF" fill-opacity="0.84" font-family="Arial, sans-serif" font-size="18">dokumentarisch, ruhig, ohne explizite Gewalt</text>
+  <defs>
+    <linearGradient id="bg3" x1="58" y1="39" x2="412" y2="674" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39505C"/>
+      <stop offset="0.48" stop-color="#1A2A34"/>
+      <stop offset="1" stop-color="#0A1218"/>
+    </linearGradient>
+    <linearGradient id="photo3" x1="85" y1="49" x2="402" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#556C77"/>
+      <stop offset="0.43" stop-color="#263842"/>
+      <stop offset="1" stop-color="#0E161C"/>
+    </linearGradient>
+    <radialGradient id="halo3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(264 204) rotate(90) scale(126)">
+      <stop stop-color="#FFF5D9"/>
+      <stop offset="0.36" stop-color="#F2D486" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F2D486" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

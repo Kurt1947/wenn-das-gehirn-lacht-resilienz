@@ -1,0 +1,33 @@
+<svg width="520" height="720" viewBox="0 0 520 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="720" rx="36" fill="#10171D"/>
+  <rect width="520" height="720" rx="36" fill="url(#bg1)"/>
+  <rect x="32" y="32" width="456" height="656" rx="30" fill="url(#photo1)" stroke="#EEF2F4" stroke-opacity="0.12"/>
+  <rect x="54" y="54" width="202" height="34" rx="17" fill="#0D151B" fill-opacity="0.58" stroke="#F4DFA8" stroke-opacity="0.4"/>
+  <text x="77" y="76" fill="#F4DFA8" fill-opacity="0.92" font-family="Arial, sans-serif" font-size="16" letter-spacing="2.8">DOKUMENTATION</text>
+  <path d="M42 392C96 338 154 315 218 315C273 315 326 342 378 333C421 326 458 305 488 280V612H32L42 392Z" fill="#2C3943" fill-opacity="0.78"/>
+  <path d="M36 440C89 381 149 347 215 347C289 347 343 394 402 388C436 385 465 369 488 352V642H32L36 440Z" fill="#3B4C58" fill-opacity="0.86"/>
+  <path d="M66 395L140 335L175 353L224 286L263 311L314 246L350 282L392 225L438 258L488 213V471H66V395Z" fill="#4E352D" fill-opacity="0.46"/>
+  <circle cx="363" cy="175" r="72" fill="#E8B764" fill-opacity="0.24"/>
+  <circle cx="363" cy="175" r="36" fill="#FFF2D2" fill-opacity="0.18"/>
+  <path d="M90 470H420V555C420 586.48 394.48 612 363 612H147C115.52 612 90 586.48 90 555V470Z" fill="#121B22" fill-opacity="0.62"/>
+  <path d="M122 468H170V612H122V468Z" fill="#202C35"/>
+  <path d="M182 468H241V612H182V468Z" fill="#1B262E"/>
+  <path d="M252 468H307V612H252V468Z" fill="#24323B"/>
+  <path d="M319 468H388V612H319V468Z" fill="#1C2730"/>
+  <path d="M66 518C112 504 154 501 200 505C254 510 304 527 354 530C402 533 447 523 488 503" stroke="#FFDFA8" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+  <rect x="56" y="582" width="408" height="76" rx="22" fill="#0E151B" fill-opacity="0.72" stroke="#EEF2F4" stroke-opacity="0.12"/>
+  <text x="78" y="615" fill="#FFF6E4" fill-opacity="0.96" font-family="Arial, sans-serif" font-size="25" font-weight="700">Zerstoerte Strasse bei Daemmerung</text>
+  <text x="78" y="642" fill="#D3DDE2" fill-opacity="0.84" font-family="Arial, sans-serif" font-size="18">gedimmtes Nachrichtenmotiv, keine explizite Gewalt</text>
+  <defs>
+    <linearGradient id="bg1" x1="52" y1="34" x2="436" y2="684" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#374D59"/>
+      <stop offset="0.5" stop-color="#1A2A34"/>
+      <stop offset="1" stop-color="#0A1218"/>
+    </linearGradient>
+    <linearGradient id="photo1" x1="81" y1="54" x2="409" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#536973"/>
+      <stop offset="0.42" stop-color="#263742"/>
+      <stop offset="1" stop-color="#121B22"/>
+    </linearGradient>
+  </defs>
+</svg>
